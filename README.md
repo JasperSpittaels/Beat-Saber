@@ -1,1 +1,1 @@
-# Beat-Saber
+# Beat Saber
